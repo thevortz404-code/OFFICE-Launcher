@@ -29,7 +29,7 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --onefile --windowed --name "OFFICE Launcher" main.py
+          pyinstaller --onefile --windowed --name "OFFICE Launcher" build.py
 
       - name: Upload launcher
         uses: actions/upload-artifact@v4
