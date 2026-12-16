@@ -1,0 +1,9 @@
+{
+    "profiles": [
+        {
+            "name": "Default",
+            "save_path": null,
+            "launch_arguments": []
+        }
+    ]
+}
